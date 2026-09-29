@@ -1,16 +1,5 @@
 {
-  "name": "feedback-somatic-beckenboden",
+  "name": "bauch-baby-beckenboden",
   "version": "1.0.0",
-  "description": "Feedback form for Somatic Beckenboden course",
-  "main": "index.html",
-  "scripts": {
-    "dev": "netlify dev",
-    "build": "echo 'No build needed'"
-  },
-  "keywords": [],
-  "author": "Bauch Baby Beckenboden",
-  "license": "MIT",
-  "devDependencies": {
-    "netlify-cli": "latest"
-  }
+  "dependencies": {}
 }
