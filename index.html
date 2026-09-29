@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kurs-Feedback · Bauch Baby Beckenboden</title>
+  <title>Kurs-Feedback · Somatic Beckenboden · Bauch Baby Beckenboden</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
@@ -386,40 +386,7 @@
     }
     .styled-select:focus { border-color: var(--burgundy); }
 
-    /* "eigenes" Checkbox mit Textfeld nebeneinander */
-    .option-item-with-input {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      padding: 9px 14px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      background: var(--cream-light);
-      transition: all 0.15s;
-    }
-    .option-item-with-input:focus-within { border-color: var(--burgundy); background: #fff; }
-    .option-item-with-input input[type="checkbox"] { display: none; }
-    .option-item-with-input .dot { border-radius: 4px; flex-shrink: 0; }
-    .option-item-with-input input[type="checkbox"]:checked ~ .dot {
-      background: var(--sage-dark);
-      border-color: var(--sage-dark);
-    }
-    .eigenes-text {
-      flex: 1;
-      border: none;
-      background: transparent;
-      font-family: 'Jost', sans-serif;
-      font-size: 14px;
-      font-weight: 300;
-      color: var(--text);
-      outline: none;
-      min-height: unset;
-      resize: none;
-      padding: 0;
-    }
-    .eigenes-text::placeholder { color: var(--text-muted); }
-
-    /* Abschlusshinweis */
+    /* Closing note */
     .closing-note {
       text-align: center;
       font-size: 13px;
@@ -486,16 +453,16 @@
       </div>
     </div>
     <div class="hero-eyebrow">Deine Meinung zählt</div>
-    <h1 class="hero-h1">Wie war der Kurs</h1>
-    <span class="hero-h1-italic">für dich?</span>
-    <p class="hero-desc">Der Kurs hatte nun ein wenig Zeit nachzuwirken – und ich freue mich sehr, wenn du dir ein paar Minuten nimmst, um mir für die vergangene Einheit oder den gesamten Kurs Feedback zu geben. Es hilft mir, jeden Kurs weiterzuentwickeln. Herzlichen Dank!</p>
+    <h1 class="hero-h1">Somatic Beckenboden</h1>
+    <span class="hero-h1-italic">Dein Feedback zur Rückbildung</span>
+    <p class="hero-desc">Der Rückbildungskurs hatte nun Zeit nachzuwirken – und ich freue mich sehr, wenn du dir ein paar Minuten nimmst, um mir dein Feedback zu geben. Es hilft mir, den Kurs weiterzuentwickeln und besser auf deine Bedürfnisse nach der Geburt abzustimmen. Herzlichen Dank!</p>
   </div>
 
   <!-- CONTENT -->
   <div class="content">
 
     <div class="info-block">
-      Sollte dir etwas wirklich auf dem Herzen liegen oder du etwas dringend loswerden wollen, ruf mich gerne an. Du sollst dich in unserem Kurs wohlfühlen – wir können von Herzen gern sprechen.
+      Dein ehrliches Feedback ist wertvoll – egal ob Positives oder Kritik. Alle Angaben werden vertraulich behandelt.
     </div>
 
     <form id="feedback-form">
@@ -506,90 +473,67 @@
         <input type="text" id="teilnehmer-name" name="teilnehmer_name" placeholder="Du darfst auch anonym bleiben">
       </div>
 
-      <!-- 1. RÄUMLICHKEIT -->
+      <!-- 1. AUSGANGSSITUATION -->
       <div class="section">
         <div class="section-header">
-          <div class="section-icon">🫖</div>
-          <h2 class="section-title">Räumlichkeit</h2>
+          <div class="section-icon">⏰</div>
+          <h2 class="section-title">Ausgangssituation</h2>
         </div>
 
         <div class="question">
-          <label class="question-label">Wie empfandest du die Temperatur im Raum?</label>
+          <label class="question-label">Wie lang lag deine letzte Entbindung zurück?</label>
           <div class="options inline">
             <label class="option-item">
-              <input type="radio" name="raum_temp" value="zu kalt">
-              <span class="dot"></span> Zu kalt
+              <input type="radio" name="geburt_zeitraum" value="3-6 Wochen">
+              <span class="dot"></span> 3–6 Wochen
             </label>
             <label class="option-item">
-              <input type="radio" name="raum_temp" value="angenehm">
-              <span class="dot"></span> Angenehm
+              <input type="radio" name="geburt_zeitraum" value="2-3 Monate">
+              <span class="dot"></span> 2–3 Monate
             </label>
             <label class="option-item">
-              <input type="radio" name="raum_temp" value="zu warm">
-              <span class="dot"></span> Zu warm
+              <input type="radio" name="geburt_zeitraum" value="4-6 Monate">
+              <span class="dot"></span> 4–6 Monate
+            </label>
+            <label class="option-item">
+              <input type="radio" name="geburt_zeitraum" value="über 6 Monate">
+              <span class="dot"></span> über 6 Monate
             </label>
           </div>
         </div>
 
         <div class="question">
-          <label class="question-label">Wie wohl hast du dich im Kursraum insgesamt gefühlt?</label>
-          <div class="stars">
-            <input type="radio" name="raum_wohl" id="rw5" value="5"><label for="rw5">★</label>
-            <input type="radio" name="raum_wohl" id="rw4" value="4"><label for="rw4">★</label>
-            <input type="radio" name="raum_wohl" id="rw3" value="3"><label for="rw3">★</label>
-            <input type="radio" name="raum_wohl" id="rw2" value="2"><label for="rw2">★</label>
-            <input type="radio" name="raum_wohl" id="rw1" value="1"><label for="rw1">★</label>
-          </div>
-        </div>
-
-        <div class="question">
-          <label class="question-label">Wie war der Platz für dich auf der Matte?</label>
-          <div class="options inline">
-            <label class="option-item">
-              <input type="radio" name="raum_platz" value="zu eng">
-              <span class="dot"></span> Etwas eng
+          <label class="question-label">Wie war dein Beckenboden-Zustand vor dem Kurs? <span class="required">*</span></label>
+          <span class="question-hint">Mehrfachnennung möglich – wie du dich damals wirklich gefühlt hast.</span>
+          <div class="options">
+            <label class="option-item checkbox">
+              <input type="checkbox" name="zustand_vorher" value="angespannt">
+              <span class="dot"></span> Angespannt / verkrampft
             </label>
-            <label class="option-item">
-              <input type="radio" name="raum_platz" value="genug">
-              <span class="dot"></span> Genug Platz
+            <label class="option-item checkbox">
+              <input type="checkbox" name="zustand_vorher" value="schwach">
+              <span class="dot"></span> Schwach / Urinverlust bei Belastung
             </label>
-            <label class="option-item">
-              <input type="radio" name="raum_platz" value="viel">
-              <span class="dot"></span> Viel Platz
+            <label class="option-item checkbox">
+              <input type="checkbox" name="zustand_vorher" value="schmerz">
+              <span class="dot"></span> Schmerzen / Druckgefühl
+            </label>
+            <label class="option-item checkbox">
+              <input type="checkbox" name="zustand_vorher" value="unbewusst">
+              <span class="dot"></span> Ich habe ihn kaum wahrgenommen
+            </label>
+            <label class="option-item checkbox">
+              <input type="checkbox" name="zustand_vorher" value="ok">
+              <span class="dot"></span> Eigentlich ok
             </label>
           </div>
-        </div>
-
-        <div class="question">
-          <label class="question-label">Womit hättest Du Dich wohler gefühlt?</label>
-          <textarea name="raum_wunsch" placeholder="Vielleicht hast Du einen Gedanken der mir zukünftig hilft, den Raum angenehmer zu gestalten …"></textarea>
-        </div>
-
-        <div class="question">
-          <label class="question-label">Wie passend war für dich die Beleuchtung?</label>
-          <div class="scale-wrap">
-            <span class="scale-label-text">Zu hell</span>
-            <div class="scale-buttons">
-              <input type="radio" name="licht_skala" id="ls1" value="1"><label for="ls1">1</label>
-              <input type="radio" name="licht_skala" id="ls2" value="2"><label for="ls2">2</label>
-              <input type="radio" name="licht_skala" id="ls3" value="3"><label for="ls3">3</label>
-              <input type="radio" name="licht_skala" id="ls4" value="4"><label for="ls4">4</label>
-              <input type="radio" name="licht_skala" id="ls5" value="5"><label for="ls5">5</label>
-            </div>
-            <span class="scale-label-text">Genau richtig / stimmungsvoll</span>
-          </div>
-        </div>
-
-        <div class="question">
-          <label class="question-label">Welche Art der Beleuchtung wünschst Du Dir?</label>
-          <textarea name="licht_wunsch" placeholder="Kerzenlicht, buntes Licht, wechselndes Licht…"></textarea>
         </div>
       </div>
 
-      <!-- 3. KÖRPERGEFÜHL & ÜBUNGEN -->
+      <!-- 2. KÖRPERGEFÜHL & ÜBUNGEN -->
       <div class="section">
         <div class="section-header">
-          <div class="section-icon">🌿</div>
+          <div class="section-icon">💫</div>
           <h2 class="section-title">Körpergefühl & Übungen</h2>
         </div>
 
@@ -597,28 +541,28 @@
           <label class="question-label">Hast du während des Kurses Schmerzen, Beschwerden oder Unangenehmes erlebt?</label>
           <div class="options inline">
             <label class="option-item">
-              <input type="radio" name="schmerz_ja" value="nein">
+              <input type="radio" name="schmerz_kurs" value="nein">
               <span class="dot"></span> Nein
             </label>
             <label class="option-item">
-              <input type="radio" name="schmerz_ja" value="unangenehm">
+              <input type="radio" name="schmerz_kurs" value="unangenehm">
               <span class="dot"></span> Mir war etwas unangenehm
             </label>
             <label class="option-item">
-              <input type="radio" name="schmerz_ja" value="leicht">
-              <span class="dot"></span> Leichtes Unbehagen / Schmerz
+              <input type="radio" name="schmerz_kurs" value="leicht">
+              <span class="dot"></span> Leichtes Unbehagen
             </label>
             <label class="option-item">
-              <input type="radio" name="schmerz_ja" value="ja">
-              <span class="dot"></span> Ja, deutliche Schmerzen
+              <input type="radio" name="schmerz_kurs" value="ja">
+              <span class="dot"></span> Ja, Schmerzen
             </label>
           </div>
         </div>
 
         <div class="question">
           <label class="question-label">Falls ja: Was genau? Welche Übungen oder Körperstellen waren betroffen?</label>
-          <span class="question-hint">Hilft mir, Alternativen oder Hinweise einzubauen – gilt für Schmerzen genauso wie für unangenehme Empfindungen.</span>
-          <textarea name="beschwerde_detail" placeholder="z. B. Knie beim Vierfüsslerstand, eine Übung hat sich komisch angefühlt …"></textarea>
+          <span class="question-hint">Das hilft mir, Alternativen einzubauen.</span>
+          <textarea name="schmerz_detail" placeholder="z. B. Knie, Rücken, eine Übung hat sich unangenehm angefühlt …"></textarea>
         </div>
 
         <div class="question">
@@ -633,8 +577,8 @@
         </div>
 
         <div class="question">
-          <label class="question-label">Wie würdest du das Tempo des Kurses beschreiben?</label>
-          <span class="question-hint">Somatisches Yoga / Somatic Körpermitte & Beckenboden kann in sehr unterschiedlichen Tempi stattfinden. In einer Gruppe kann es passieren, dass das Tempo für dich nicht perfekt passt.</span>
+          <label class="question-label">Wie war das Tempo des Kurses?</label>
+          <span class="question-hint">Somatische Arbeit findet in ihrem eigenen Rhythmus statt – für dich perfekt oder zu langsam/schnell?</span>
           <div class="options inline">
             <label class="option-item">
               <input type="radio" name="tempo" value="zu langsam">
@@ -652,160 +596,205 @@
         </div>
 
         <div class="question">
-          <label class="question-label">Die Einheit hat bei dir ausgelöst, dass …</label>
+          <label class="question-label">Merkst du eine Veränderung in deinem Beckenboden nach dem Kurs? <span class="required">*</span></label>
           <div class="options">
             <label class="option-item">
-              <input type="radio" name="empfehlen" value="ja">
-              <span class="dot"></span> Du dich auf das nächste Mal freust
+              <input type="radio" name="veraenderung_ja" value="ja">
+              <span class="dot"></span> Ja, ich merke eine Veränderung
             </label>
             <label class="option-item">
-              <input type="radio" name="empfehlen" value="vielleicht">
-              <span class="dot"></span> Du dem nächsten Mal skeptisch entgegenblickst
+              <input type="radio" name="veraenderung_ja" value="vielleicht">
+              <span class="dot"></span> Vielleicht, noch nicht ganz sicher
             </label>
             <label class="option-item">
-              <input type="radio" name="empfehlen" value="nein">
-              <span class="dot"></span> Du lieber nicht teilnehmen würdest
+              <input type="radio" name="veraenderung_ja" value="nein">
+              <span class="dot"></span> Nicht wirklich
+            </label>
+          </div>
+        </div>
+
+        <div class="question">
+          <label class="question-label">Falls ja: Welche Veränderung nimmst du wahr?</label>
+          <span class="question-hint">z. B. weniger Spannung, bessere Wahrnehmung, sicherer im Alltag, mehr Stabilität …</span>
+          <textarea name="veraenderung_beschreibung" placeholder="Beschreib gerne in deinen eigenen Worten …"></textarea>
+        </div>
+      </div>
+
+      <!-- 3. SOMATISCHE WAHRNEHMUNG -->
+      <div class="section">
+        <div class="section-header">
+          <div class="section-icon">🧘‍♀️</div>
+          <h2 class="section-title">Somatische Wahrnehmung</h2>
+        </div>
+
+        <div class="question">
+          <label class="question-label">Wie ist dein Körperbewusstsein durch die somatische Arbeit geworden?</label>
+          <div class="scale-wrap">
+            <span class="scale-label-text">Gleich geblieben</span>
+            <div class="scale-buttons">
+              <input type="radio" name="koerper_bewusstsein" id="kb1" value="1"><label for="kb1">1</label>
+              <input type="radio" name="koerper_bewusstsein" id="kb2" value="2"><label for="kb2">2</label>
+              <input type="radio" name="koerper_bewusstsein" id="kb3" value="3"><label for="kb3">3</label>
+              <input type="radio" name="koerper_bewusstsein" id="kb4" value="4"><label for="kb4">4</label>
+              <input type="radio" name="koerper_bewusstsein" id="kb5" value="5"><label for="kb5">5</label>
+            </div>
+            <span class="scale-label-text">Viel bewusster geworden</span>
+          </div>
+        </div>
+
+        <div class="question">
+          <label class="question-label">Fiel dir die „Verlangsamung" und die somatische Herangehensweise leicht?</label>
+          <span class="question-hint">Oder war es ungewohnt / schwer, in diesem Tempo zu sein?</span>
+          <div class="options">
+            <label class="option-item">
+              <input type="radio" name="verlangsamung" value="sehr leicht">
+              <span class="dot"></span> Sehr leicht – genau das richtig für mich
+            </label>
+            <label class="option-item">
+              <input type="radio" name="verlangsamung" value="anfangs schwer">
+              <span class="dot"></span> Anfangs schwer, dann besser
+            </label>
+            <label class="option-item">
+              <input type="radio" name="verlangsamung" value="bleibt schwer">
+              <span class="dot"></span> War schwer und blieb schwer
+            </label>
+          </div>
+        </div>
+
+        <div class="question">
+          <label class="question-label">Wie präsent warst du in deinem Körper während der Einheiten?</label>
+          <div class="scale-wrap">
+            <span class="scale-label-text">Sehr abgelenkt</span>
+            <div class="scale-buttons">
+              <input type="radio" name="praesenz" id="pr1" value="1"><label for="pr1">1</label>
+              <input type="radio" name="praesenz" id="pr2" value="2"><label for="pr2">2</label>
+              <input type="radio" name="praesenz" id="pr3" value="3"><label for="pr3">3</label>
+              <input type="radio" name="praesenz" id="pr4" value="4"><label for="pr4">4</label>
+              <input type="radio" name="praesenz" id="pr5" value="5"><label for="pr5">5</label>
+            </div>
+            <span class="scale-label-text">Sehr präsent & im Flow</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. PRAKTISCHE UMSETZUNG -->
+      <div class="section">
+        <div class="section-header">
+          <div class="section-icon">🏠</div>
+          <h2 class="section-title">Praktische Umsetzung</h2>
+        </div>
+
+        <div class="question">
+          <label class="question-label">Machst du die Übungen zu Hause weiter?</label>
+          <div class="options">
+            <label class="option-item">
+              <input type="radio" name="zuhause_uebt" value="regelmaessig">
+              <span class="dot"></span> Ja, regelmäßig
+            </label>
+            <label class="option-item">
+              <input type="radio" name="zuhause_uebt" value="manchmal">
+              <span class="dot"></span> Ja, manchmal
+            </label>
+            <label class="option-item">
+              <input type="radio" name="zuhause_uebt" value="nicht wirklich">
+              <span class="dot"></span> Nicht wirklich
+            </label>
+            <label class="option-item">
+              <input type="radio" name="zuhause_uebt" value="noch nicht">
+              <span class="dot"></span> Noch nicht angefangen
+            </label>
+          </div>
+        </div>
+
+        <div class="question">
+          <label class="question-label">Brauchst du mehr Anleitung für Zuhause?</label>
+          <span class="question-hint">Was würde dir helfen, regelmäßig zu üben?</span>
+          <div class="options">
+            <label class="option-item checkbox">
+              <input type="checkbox" name="zuhause_hilfe" value="video">
+              <span class="dot"></span> Video-Anleitungen
+            </label>
+            <label class="option-item checkbox">
+              <input type="checkbox" name="zuhause_hilfe" value="handout">
+              <span class="dot"></span> Schriftliches Handout / PDF
+            </label>
+            <label class="option-item checkbox">
+              <input type="checkbox" name="zuhause_hilfe" value="audio">
+              <span class="dot"></span> Audio-Anleitung (geführte Praxis)
+            </label>
+            <label class="option-item checkbox">
+              <input type="checkbox" name="zuhause_hilfe" value="routine">
+              <span class="dot"></span> Eine konkrete tägliche Routine
+            </label>
+            <label class="option-item checkbox">
+              <input type="checkbox" name="zuhause_hilfe" value="nichts">
+              <span class="dot"></span> Ich brauche keine weitere Anleitung
             </label>
           </div>
         </div>
       </div>
 
-      <!-- 5. ÜBER DICH -->
+      <!-- 5. ALLGEMEINES -->
       <div class="section">
         <div class="section-header">
-          <div class="section-icon">🌸</div>
-          <h2 class="section-title">Über dich</h2>
+          <div class="section-icon">🤝</div>
+          <h2 class="section-title">Allgemeines</h2>
         </div>
 
         <div class="question">
-          <label class="question-label">Wie war deine Erfahrung mit dem Beckenboden vor dem Kurs?</label>
-          <div class="options">
-            <label class="option-item">
-              <input type="radio" name="erfahrung" value="keine">
-              <span class="dot"></span> Keine Vorerfahrung
-            </label>
-            <label class="option-item">
-              <input type="radio" name="erfahrung" value="bisschen">
-              <span class="dot"></span> Ein wenig (z. B. aus Yoga oder Pilates)
-            </label>
-            <label class="option-item">
-              <input type="radio" name="erfahrung" value="viel">
-              <span class="dot"></span> Ich übe regelmäßig
-            </label>
-            <label class="option-item">
-              <input type="radio" name="erfahrung" value="therapeutisch">
-              <span class="dot"></span> Ich war / bin in Beckenbodentherapie
-            </label>
+          <label class="question-label">Würdest du den Kurs weiterempfehlen?</label>
+          <div class="stars">
+            <input type="radio" name="empfehlen" id="emp5" value="5"><label for="emp5">★</label>
+            <input type="radio" name="empfehlen" id="emp4" value="4"><label for="emp4">★</label>
+            <input type="radio" name="empfehlen" id="emp3" value="3"><label for="emp3">★</label>
+            <input type="radio" name="empfehlen" id="emp2" value="2"><label for="emp2">★</label>
+            <input type="radio" name="empfehlen" id="emp1" value="1"><label for="emp1">★</label>
           </div>
         </div>
 
         <div class="question">
-          <label class="question-label">Wie hast du dich nach dem Kurs gefühlt?</label>
-          <div class="options">
-            <label class="option-item">
-              <input type="radio" name="nachher" value="erholt">
-              <span class="dot"></span> Erholt und zentriert
-            </label>
-            <label class="option-item">
-              <input type="radio" name="nachher" value="energetisch">
-              <span class="dot"></span> Lebendig und energetisch
-            </label>
-            <label class="option-item">
-              <input type="radio" name="nachher" value="neutral">
-              <span class="dot"></span> Neutral
-            </label>
-            <label class="option-item">
-              <input type="radio" name="nachher" value="ueberwaeltigt">
-              <span class="dot"></span> Etwas überwältigt / verarbeite noch
-            </label>
-          </div>
-        </div>
-
-        <div class="question">
-          <label class="question-label">Welcher Altersgruppe gehörst du an?</label>
-          <div class="options inline">
-            <label class="option-item">
-              <input type="radio" name="alter" value="unter30">
-              <span class="dot"></span> unter 30
-            </label>
-            <label class="option-item">
-              <input type="radio" name="alter" value="30-45">
-              <span class="dot"></span> 30–45
-            </label>
-            <label class="option-item">
-              <input type="radio" name="alter" value="46-60">
-              <span class="dot"></span> 46–60
-            </label>
-            <label class="option-item">
-              <input type="radio" name="alter" value="über60">
-              <span class="dot"></span> über 60
-            </label>
-          </div>
-        </div>
-      </div>
-
-      <!-- 6. Raum für Dich -->
-      <div class="section">
-        <div class="section-header">
-          <div class="section-icon">💬</div>
-          <h2 class="section-title">Raum für Dich</h2>
+          <label class="question-label">Welche Themen fehlen für weitere Rückbildungskurse?</label>
+          <span class="question-hint">Was hättest du dir neben Beckenboden noch gewünscht?</span>
+          <textarea name="weitere_themen" placeholder="z. B. Beckenboden & Sexualität, Beckenboden im Alltag, Rückengesundheit, Emotionale Rückbildung …"></textarea>
         </div>
 
         <div class="question">
           <label class="question-label">Was hat dir im Kurs am besten gefallen oder hat dir besonders geholfen? <span class="required">*</span></label>
-          <span class="question-hint">Gerne auch eine kurze Szene, ein Moment oder eine konkrete Übung …</span>
-          <textarea name="beruehrt" placeholder="Z. B. Die Entspannungsphase, eine bestimmte Übung, die Atmung, der Austausch mit der Gruppe …" required></textarea>
+          <span class="question-hint">Ein Moment, eine Übung, die Art wie ich unterrichte, die Gruppe …</span>
+          <textarea name="positives" placeholder="Dein ehrliches Feedback ist mir wertvoll …" required></textarea>
         </div>
 
         <div class="question">
-          <label class="question-label">Gibt es Themen oder Übungsbereiche, die du dir für künftige Kurse wünschst oder das Du mir mitgeben möchtest?</label>
-          <textarea name="wunschthemen" placeholder="z. B. Atem & Beckenboden, postpartale Rückkehr, Zyklusarbeit …"></textarea>
+          <label class="question-label">Gibt es noch etwas, das du mir mitgeben möchtest?</label>
+          <textarea name="sonstiges" placeholder="Kritik, Wünsche, Gedanken …"></textarea>
         </div>
       </div>
 
-      <!-- 7. WUNSCH-INHALTE -->
+      <!-- 6. OFFENE FRAGEN -->
       <div class="section">
         <div class="section-header">
-          <div class="section-icon">📬</div>
-          <h2 class="section-title">Was hättest Du gern vorab gewusst?</h2>
+          <div class="section-icon">❓</div>
+          <h2 class="section-title">Der Kurs ist abgeschlossen</h2>
         </div>
 
         <div class="question">
-          <label class="question-label">Denkst Du es wäre sinnvoll zukünftig zu den folgenden Themen vor Kursbeginn Informationen bereitzustellen?</label>
-          <span class="question-hint">Mehreres wählbar – ich schicke dir die Inhalte nach deiner Buchung zu.</span>
-          <div class="options" style="margin-top: 4px;">
-            <label class="option-item checkbox">
-              <input type="checkbox" name="info_themen" value="nervensystem">
-              <span class="dot"></span> Nervensystem
-            </label>
-            <label class="option-item checkbox">
-              <input type="checkbox" name="info_themen" value="somatische_arbeit">
-              <span class="dot"></span> Somatische Arbeit
-            </label>
-            <label class="option-item checkbox">
-              <input type="checkbox" name="info_themen" value="yoga_somatic">
-              <span class="dot"></span> Yoga im Somatic Yoga Kontext
-            </label>
-            <div class="option-item-with-input">
-              <label style="display:flex;align-items:center;gap:8px;cursor:pointer;flex-shrink:0;">
-                <input type="checkbox" name="info_themen" value="eigenes" id="cb-eigenes">
-                <span class="dot" style="width:14px;height:14px;border-radius:4px;border:1.5px solid var(--border);background:#fff;flex-shrink:0;transition:all 0.15s;"></span>
-              </label>
-              <input class="eigenes-text" type="text" name="info_eigenes" placeholder="Eigenes Thema …"
-                onfocus="document.getElementById('cb-eigenes').checked=true; document.querySelector('label[for=cb-eigenes] .dot, #cb-eigenes ~ .dot');"
-              >
-            </div>
-          </div>
+          <label class="question-label">Hast du noch offene Fragen an mich zum Thema Beckenboden, Rückbildung oder zum Alltag?</label>
+          <span class="question-hint">Ich antworte dir gerne – gib mir bitte auch an, wie ich dich am besten erreiche (siehe Datenschutzerklärung).</span>
         </div>
 
         <div class="question">
-          <label class="question-label">In welcher Form möchtest du die Inhalte am liebsten erhalten?</label>
-          <select name="info_format" class="styled-select">
-            <option value="" disabled selected>Bitte wählen …</option>
-            <option value="video">Per Video abrufbar</option>
-            <option value="schriftlich">Schriftlich</option>
-            <option value="beides">Beides gerne</option>
-          </select>
+          <label class="question-label">Frage 1</label>
+          <textarea name="frage_1" placeholder="Deine erste Frage …"></textarea>
+        </div>
+
+        <div class="question">
+          <label class="question-label">Frage 2</label>
+          <textarea name="frage_2" placeholder="Deine zweite Frage …"></textarea>
+        </div>
+
+        <div class="question">
+          <label class="question-label">Frage 3</label>
+          <textarea name="frage_3" placeholder="Deine dritte Frage …"></textarea>
         </div>
       </div>
 
@@ -815,17 +804,22 @@
         <label class="r-option" onclick="selectCheck(event, this)">
           <input type="checkbox" name="consent-dsgvo" value="dsgvo" />
           <span class="c-dot"></span>
-          Ich habe die 
-          <a href="https://www.bauch-baby-beckenboden.de/datenschutz/" target="_blank" 
+          Ich habe die
+          <a href="https://www.bauch-baby-beckenboden.de/datenschutz/" target="_blank"
              style="color:var(--burgundy);text-decoration:underline;display:inline;">
             Datenschutzerklärung
-          </a> 
+          </a>
           gelesen und willige ein.*
         </label>
         <label class="r-option" onclick="selectCheck(event, this)">
           <input type="checkbox" name="consent-notiz" value="notiz" />
           <span class="c-dot"></span>
           Ich bin damit einverstanden, dass meine Angaben in anonymisierter Form für die Stundenplanung genutzt werden.*
+        </label>
+        <label class="r-option" onclick="selectCheck(event, this)">
+          <input type="checkbox" name="consent-fragen" value="fragen" />
+          <span class="c-dot"></span>
+          Ich bin damit einverstanden, dass meine Fragen per E-Mail beantwortet werden.*
         </label>
       </div>
 
@@ -837,7 +831,7 @@
     </form>
 
     <div class="thankyou" id="thankyou">
-      <div class="ty-icon">🌿</div>
+      <div class="ty-icon">💫</div>
       <h2>Herzlichen Dank!</h2>
       <p>Dein Feedback ist angekommen.<br>Es fließt direkt in die Weiterentwicklung des Kurses ein.</p>
     </div>
@@ -845,17 +839,6 @@
   </div>
 
 <script>
-  // "Eigenes Thema" – Checkbox automatisch setzen beim Tippen
-  const eigenesInput = document.querySelector('input[name="info_eigenes"]');
-  const eigenesCb    = document.getElementById('cb-eigenes');
-  const eigenesDot   = eigenesInput.closest('.option-item-with-input').querySelector('.dot');
-  eigenesInput.addEventListener('input', () => {
-    const hasText = eigenesInput.value.trim().length > 0;
-    eigenesCb.checked = hasText;
-    eigenesDot.style.background    = hasText ? 'var(--sage-dark)' : '#fff';
-    eigenesDot.style.borderColor   = hasText ? 'var(--sage-dark)' : 'var(--border)';
-  });
-
   function selectCheck(event, label) {
     if (event.target.tagName === 'A') return;
     event.preventDefault();
@@ -870,8 +853,9 @@
     // ── Consent-Pflichtprüfung ──────────────────────────────
     const dsgvo = this.querySelector('input[name="consent-dsgvo"]');
     const notiz = this.querySelector('input[name="consent-notiz"]');
+    const fragen = this.querySelector('input[name="consent-fragen"]');
 
-    if (!dsgvo.checked || !notiz.checked) {
+    if (!dsgvo.checked || !notiz.checked || !fragen.checked) {
       const group = document.getElementById('consent-group');
       group.scrollIntoView({ behavior: 'smooth', block: 'center' });
       group.style.outline = '2px solid var(--burgundy)';
@@ -889,28 +873,28 @@
     const get = (name) => fd.get(name) || '–';
 
     const payload = {
-      teilnehmer_name: get('teilnehmer_name'),
-      kurs:            get('kurs') !== '–' ? get('kurs') : 'Kurs',
-      eingereicht_am:  new Date().toLocaleDateString('de-DE', { day:'2-digit', month:'2-digit', year:'numeric' }),
-      raum_wohl:       get('raum_wohl'),
-      raum_temp:       get('raum_temp'),
-      raum_platz:      get('raum_platz'),
-      raum_wunsch:     get('raum_wunsch'),
-      licht_skala:     get('licht_skala'),
-      licht_wunsch:    get('licht_wunsch'),
-      schmerz:         get('schmerz_ja'),
-      schmerz_detail:  get('beschwerde_detail'),
-      modifikation:    get('modifikation'),
-      tempo:           get('tempo'),
-      empfehlen:       get('empfehlen'),
-      erfahrung:       get('erfahrung'),
-      nachher:         get('nachher'),
-      alter:           get('alter'),
-      beruehrt:        get('beruehrt'),
-      wunschthemen:    get('wunschthemen'),
-      info_themen:     fd.getAll('info_themen').join(', ') || '–',
-      info_eigenes:    get('info_eigenes'),
-      info_format:     get('info_format'),
+      teilnehmer_name:        get('teilnehmer_name'),
+      geburt_zeitraum:        get('geburt_zeitraum'),
+      zustand_vorher:         fd.getAll('zustand_vorher').join(', ') || '–',
+      schmerz_kurs:           get('schmerz_kurs'),
+      schmerz_detail:         get('schmerz_detail'),
+      modifikation:           get('modifikation'),
+      tempo:                  get('tempo'),
+      veraenderung_ja:        get('veraenderung_ja'),
+      veraenderung_beschreibung: get('veraenderung_beschreibung'),
+      koerper_bewusstsein:    get('koerper_bewusstsein'),
+      verlangsamung:          get('verlangsamung'),
+      praesenz:               get('praesenz'),
+      zuhause_uebt:           get('zuhause_uebt'),
+      zuhause_hilfe:          fd.getAll('zuhause_hilfe').join(', ') || '–',
+      empfehlen:              get('empfehlen'),
+      weitere_themen:         get('weitere_themen'),
+      positives:              get('positives'),
+      sonstiges:              get('sonstiges'),
+      frage_1:                get('frage_1'),
+      frage_2:                get('frage_2'),
+      frage_3:                get('frage_3'),
+      eingereicht_am:         new Date().toLocaleDateString('de-DE', { day:'2-digit', month:'2-digit', year:'numeric' }),
     };
 
     try {
